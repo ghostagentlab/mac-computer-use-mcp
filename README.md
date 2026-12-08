@@ -7,6 +7,8 @@ see and control your Mac: take screenshots, click, type, scroll and drag.
 
 > Early version (0.1). Mac only, main display only.
 
+[![ghostagentlab/mac-computer-use-mcp MCP server](https://glama.ai/mcp/servers/ghostagentlab/mac-computer-use-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ghostagentlab/mac-computer-use-mcp)
+
 ![An AI dragging a slider puzzle on a Mac, with the red "AI is controlling this Mac" badge showing](https://raw.githubusercontent.com/ghostagentlab/mac-computer-use-mcp/main/media/gif/3.5.gif)
 
 ![How it works: your AI app talks to mac-computer-use-mcp over MCP, which sees your Mac's screen and moves its mouse and keyboard](https://raw.githubusercontent.com/ghostagentlab/mac-computer-use-mcp/main/docs/how-it-works.svg)
@@ -166,6 +168,11 @@ held mouse buttons and keys.
 
 Resuming relies on the AI being honest that you said "carry on". If an AI
 resumes by itself, press Stop again and stop using that model.
+
+## On Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/ghostagentlab/mac-computer-use-mcp).
+There you can browse its tools and check its quality score.
 
 ## Development
 
