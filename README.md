@@ -64,7 +64,7 @@ Requires macOS. The quick way uses [uv](https://docs.astral.sh/uv/)
 ### Claude Code: one line
 
 ```sh
-claude mcp add mac-computer-use -- uvx --from git+https://github.com/ghostagentlab/mac-computer-use-mcp mac-computer-use-mcp
+claude mcp add mac-computer-use -- uvx mac-computer-use-mcp
 ```
 
 ### Claude Desktop, Cursor and others
@@ -76,7 +76,7 @@ Add this to the app's MCP config:
   "mcpServers": {
     "mac-computer-use": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/ghostagentlab/mac-computer-use-mcp", "mac-computer-use-mcp"]
+      "args": ["mac-computer-use-mcp"]
     }
   }
 }
@@ -88,6 +88,12 @@ in Terminal to see it, e.g. `/opt/homebrew/bin/uvx`).
 ### Without uv
 
 Requires Python 3.10+.
+
+```sh
+pip install mac-computer-use-mcp
+```
+
+Or from source:
 
 ```sh
 git clone https://github.com/ghostagentlab/mac-computer-use-mcp.git
