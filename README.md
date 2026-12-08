@@ -5,9 +5,9 @@ see and control your Mac: take screenshots, click, type, scroll and drag.
 
 > Early version (0.1). Mac only, main display only.
 
-![An AI dragging a slider puzzle on a Mac, with the red "AI is controlling this Mac" badge showing](media/gif/3.5.gif)
+![An AI dragging a slider puzzle on a Mac, with the red "AI is controlling this Mac" badge showing](https://raw.githubusercontent.com/ghostagentlab/mac-computer-use-mcp/main/media/gif/3.5.gif)
 
-![How it works: your AI app talks to mac-computer-use-mcp over MCP, which sees your Mac's screen and moves its mouse and keyboard](docs/how-it-works.svg)
+![How it works: your AI app talks to mac-computer-use-mcp over MCP, which sees your Mac's screen and moves its mouse and keyboard](https://raw.githubusercontent.com/ghostagentlab/mac-computer-use-mcp/main/docs/how-it-works.svg)
 
 ## Why this one
 
