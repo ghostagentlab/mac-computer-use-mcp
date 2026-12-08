@@ -1,5 +1,7 @@
 # mac-computer-use-mcp
 
+<!-- mcp-name: io.github.ghostagentlab/mac-computer-use-mcp -->
+
 An MCP server that lets AI apps (Claude Desktop, Claude Code, Cursor, and others)
 see and control your Mac: take screenshots, click, type, scroll and drag.
 

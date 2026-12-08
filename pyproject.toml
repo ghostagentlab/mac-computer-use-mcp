@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mac-computer-use-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server that lets AI apps see and control your Mac: screenshots, clicks, typing and natural mouse movement."
 readme = "README.md"
 license = "MIT"

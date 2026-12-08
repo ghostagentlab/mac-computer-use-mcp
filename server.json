@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ghostagentlab/mac-computer-use-mcp",
+  "title": "Mac Computer Use",
+  "description": "Lets any AI app see and control your Mac: screenshots, clicks, typing, with a Stop button.",
+  "repository": {
+    "url": "https://github.com/ghostagentlab/mac-computer-use-mcp",
+    "source": "github",
+    "id": "1488741676"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mac-computer-use-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
