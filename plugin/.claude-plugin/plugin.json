@@ -1,0 +1,19 @@
+{
+  "name": "mac-computer-use",
+  "version": "0.1.1",
+  "description": "Lets Claude see and control your Mac: screenshots, clicks, typing, scrolling and dragging, with a Stop button.",
+  "author": {
+    "name": "ghostagentlab",
+    "url": "https://github.com/ghostagentlab"
+  },
+  "homepage": "https://github.com/ghostagentlab/mac-computer-use-mcp",
+  "repository": "https://github.com/ghostagentlab/mac-computer-use-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "macos", "computer-use", "automation"],
+  "mcpServers": {
+    "mac-computer-use": {
+      "command": "uvx",
+      "args": ["mac-computer-use-mcp"]
+    }
+  }
+}

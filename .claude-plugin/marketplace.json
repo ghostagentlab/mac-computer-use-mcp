@@ -1,0 +1,16 @@
+{
+  "name": "ghostagentlab",
+  "description": "Tools from ghostagentlab for AI agents on macOS.",
+  "owner": {
+    "name": "ghostagentlab",
+    "url": "https://github.com/ghostagentlab"
+  },
+  "plugins": [
+    {
+      "name": "mac-computer-use",
+      "source": "./plugin",
+      "description": "Lets Claude see and control your Mac: screenshots, clicks, typing, scrolling and dragging, with a Stop button.",
+      "category": "productivity"
+    }
+  ]
+}

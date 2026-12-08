@@ -63,7 +63,22 @@ dropped key-up can never leave Shift stuck and turn the rest into CAPITALS.
 Requires macOS. The quick way uses [uv](https://docs.astral.sh/uv/)
 (`brew install uv`), which downloads and runs the server for you.
 
-### Claude Code: one line
+### Claude Code: as a plugin
+
+Type this inside Claude Code:
+
+```
+/plugin install mac-computer-use --marketplace ghostagentlab/mac-computer-use-mcp
+```
+
+On older versions of Claude Code, use two steps instead:
+
+```
+/plugin marketplace add ghostagentlab/mac-computer-use-mcp
+/plugin install mac-computer-use@ghostagentlab
+```
+
+### Claude Code: one line in Terminal
 
 ```sh
 claude mcp add mac-computer-use -- uvx mac-computer-use-mcp
