@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mac-computer-use-mcp"
+version = "0.1.0"
+description = "MCP server that lets AI apps see and control your Mac: screenshots, clicks, typing and natural mouse movement."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+classifiers = [
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "mcp>=2.3,<3",
+    "pyautogui>=0.9.54",
+    "pillow>=10",
+    "pyobjc-framework-Cocoa>=10",
+    "pyobjc-framework-Quartz>=10",
+    "pyobjc-framework-ApplicationServices>=10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+mac-computer-use-mcp = "mac_computer_use_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mac_computer_use_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
